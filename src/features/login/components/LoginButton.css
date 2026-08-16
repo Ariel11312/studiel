@@ -1,0 +1,61 @@
+.login-container {
+  max-width: 360px;
+  margin: 80px auto;
+  padding: 40px 32px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.login-container h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: #1a1a1a;
+}
+
+.login-container p {
+  margin: 0 0 24px;
+  color: #666;
+  font-size: 14px;
+}
+
+.login-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-btn:last-child {
+  margin-bottom: 0;
+}
+
+.google-btn {
+  background: #ffffff;
+  color: #1a1a1a;
+}
+
+.google-btn:hover {
+  background: #f7f7f7;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.facebook-btn {
+  background: #1877f2;
+  color: #ffffff;
+  border-color: #1877f2;
+}
+
+.facebook-btn:hover {
+  background: #166fe0;
+}
